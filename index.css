@@ -6,7 +6,8 @@ body{
     font-family: "Inter", sans-serif;
     background-color: #181724;
     margin: 40px 20px;
-    max-width: 1200px;
+    width: 100%;
+    max-width: none;
 }
 
 header {
@@ -28,11 +29,6 @@ nav{
     display: flex;
     gap: 15px;
     text-align: center;
-}
-
-nav button{
-    border: 0px;
-    border-radius: 4px;
 }
 
 .flecha-alt{
@@ -58,13 +54,6 @@ nav button{
 .Badalona h1{
     font-size: 76px;
     margin: 0px;
-}
-
-.Badalona button{
-    padding: 14px 22px;
-    border-radius: 4px;
-    background-color: #CAFF52;
-    border: 0px;
 }
 
 .Badalona img{
@@ -239,6 +228,155 @@ form input{
     width: 400px;
 }
 
+.Badalona button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 4px;
+    background-color: #CAFF52;
+}
+
+.Inscriu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 4px;
+    background-color: #CAFF52;
+}
+
+.Inscriudos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 4px;
+    background-color: #CAFF52;
+}
+
 @media screen and (max-width: 375px){
-    
+
+    body{
+        margin: 0;
+        width: 100%;
+    }
+
+    header{
+        margin: 0;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .head{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    nav{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .primero{
+        flex-direction: column;
+        margin: 20px;
+        gap: 20px;
+    }
+
+    .Badalona h1{
+        font-size: 40px;
+    }
+
+    .fiesta{
+        width: 100%;
+        height: auto;
+    }
+
+    .divisor{
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .target{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .targeta{
+        width: 90%;
+        margin: 10px;
+        flex: none;
+    }
+
+    .target img{
+        width: 100%;
+    }
+
+    .centro{
+        padding: 20px;
+    }
+
+    .centro h2,
+    .tablas h2{
+        font-size: 30px;
+    }
+
+    .tablas{
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+        overflow-x: auto;
+    }
+
+    .tablasuno{
+        width: 100%;
+        margin-right: 0;
+    }
+
+    table{
+        width: 100%;
+        font-size: 12px;
+    }
+
+    tr, td, th{
+        padding: 8px;
+    }
+
+    .foot{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .formulario{
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .texto,
+    .formul{
+        width: 100%;
+        padding: 20px;
+    }
+
+    form input{
+        width: 100%;
+    }
+
+    .Inscriudos{
+        width: 100%;
+    }
+
+    .check{
+        width: 20px;
+    }
 }
