@@ -3,9 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Examen HTML-CSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    
+    <header>
+
+        <div class="head">
+            <img src="images/logo.svg" alt="logotipo" class="logotipo">
+            
+            <nav>
+                <p>Activitats</p>
+                <p>Programa</p>
+                <button class="Inscriu">Inscriu-t'hi <img class="flecha-alt" src="images/arrow-up.svg" alt="boton"></button>
+            </nav>
+        </div>
+
+    </header>
+    <main>
+
+        <div class="primero">
+            <div class="Badalona">
+                <p>BADALONA - EDICIÓ 2027</p>
+
+                <h1>El futur es crea avui.</h1>
+                
+                <p>Una jornada per descobrir la tecnologia, compartir idees i transformar la creativitat en projectes reals.</p>
+                
+                <button>Reserva la teva plaça <img class="flecha" src="images/arrow.svg" alt="flecha"></button>
+                
+                <p><img src="images/calendar.svg" alt="calendar">15 maig 2027</p>
+                
+                <p><img src="images/check.svg" alt="check">Badalona</p>
+            </div>
+            <img class="fiesta" src="images/hero.jpg" alt="fiesta">
+        </div>
+
+        <div class="divisor">
+            <p><strong>3 TALLERS</strong></p>
+            <img src="images/star.svg" alt="estrella">
+            <p><strong>1 JORNADA</strong></p>
+            <img src="images/star.svg" alt="estrella">
+            <p><strong>ENTRADA GRATUÏTA</strong></p>
+        </div>
+
+        <div class="centro">
+            <p>01 / EXPLORA</p>
+            <h2>Aprèn fent.</h2>
+
+            <div class="target">
+                <div class="targeta">
+                    <img src="images/web.jpg" alt="web">
+                    <p>TALLER / 01</p>
+                    <h3>Desenvolupament web</h3>
+                    <p>Construeix experiències digitals amb HTML i CSS.</p>
+                </div>
+                <div class="targeta">
+                    <img src="images/design.jpg" alt="design">
+                    <p>TALLER / 02</p>
+                    <h3>Disseny digital</h3>
+                    <p>Experimenta amb formes, colors i interfícies.</p>
+                </div>
+                <div class="targeta">
+                    <img src="images/robot.jpg" alt="robot">
+                    <p>TALLER / 03</p>
+                    <h3>Robòtica creativa</h3>
+                    <p>Descobreix com connectar el món físic i digital.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tablas">
+            <div class="tablasuno">
+
+                <p>02 / ORGANITZA'T</p>
+                <h2>Programa de la jornada</h2>
+                <p>Una jornada plena de descobriments, creativitat i tecnologia.</p>
+
+            </div>
+            <div class="tablasdos">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>HORA</th>
+                            <th>ACTIVITAT</th>
+                            <th>ESPAI</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>9:00</td>
+                            <td>Benvinguda</td>
+                            <td>Auditori</td>
+                        </tr>
+                        <tr>
+                            <td>10:00</td>
+                            <td>Tallers práctics</td>
+                            <td>Laboratori</td>
+                        </tr>
+                        <tr>
+                            <td>12:00</td>
+                            <td>Mostra de projectes</td>
+                            <td>Sala NOVA</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            
+        </div>
+        <div class="formulario">
+            <div class="texto">
+                <p>03 / PARTICIPA</p>
+
+                <h3>Ens veiem a NOVA?</h3>
+
+                <p>Inscripció gratuita. Places limitades. Vine a imaginar el futur amb nosaltres.</p>
+
+            </div>
+            <div class="formul">
+                <form action="">
+                <label for="text">Nom complet</label>
+                <input type="text">
+
+                <label for="text">Correu electrònic</label>
+                <input type="email">
+
+                <label for="text">Taller preferit</label>
+                <input type="text">
+
+                <p><input class="check" type="checkbox" name="checkbox">Accepto les condicions de participacio</p> 
+                </form>
+                <button class="Inscriudos">Incriu-m'hi</button>
+            </div>
+            
+        </div>
+    </main>
+    <footer>
+        <div class="foot">
+            <img src="images/logo.svg" alt="logotipo" class="logotipo">
+            <p>Festival de tecnologia i creativitat digital</p>
+            <p>&COPY; 2027 NOVA · Badalona</p>
+        </div>
+    </footer>
 </body>
 </html>
